@@ -18,7 +18,7 @@ ALERT_SOUND = r"C:\Users\Leo\Desktop\Curr Study\AI_Course\FYP\Shutter.wav"
 os.makedirs(SAVE_DIR, exist_ok=True)
 
 # === GEMINI SETUP ===
-GEMINI_API_KEY = "AIzaSyAzTruaZJ4avtK40DSCA_ROWMCVGya7BUQ"
+GEMINI_API_KEY = "YourApiHere"
 genai.configure(api_key=GEMINI_API_KEY)
 model = genai.GenerativeModel(model_name="gemini-1.5-flash")
 
