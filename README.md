@@ -25,7 +25,7 @@ A real-time face detection and intruder alert system built with YOLO, Streamlit,
 1. Clone the repository:
 ```bash
 git clone https://github.com/MuhamadTalha12/Secure-Vision.git
-cd securevision
+cd Secure-Vision
 ```
 
 2. Install required dependencies:
